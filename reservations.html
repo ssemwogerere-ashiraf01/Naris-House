@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Send a table reservation request to Naris House.">
+    <title>Reservations | Naris House</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="Naris House logo" class="logo-img" width="80" height="52">
+      NARIS <span>HOUSE</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Our Menu</a>
+        <a href="about.html">About Us</a>
+        <a class="active" href="reservations.html">Reservations</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+<section class="page-banner">
+    <p class="eyebrow">Plan your visit</p>
+    <h1>Reserve a Table</h1>
+    <p>Send us your preferred date and time.</p>
+</section>
+<section class="section form-section">
+    <div class="form-intro">
+        <p class="eyebrow">A seat at our table</p>
+        <h2>Make a reservation request</h2>
+        <p>Complete the form. Your request will be prepared as a WhatsApp message so it can reach the restaurant when the correct business number is configured.</p>
+    </div>
+<form id="reservation-form" class="contact-form">
+<label for="guest-name">Your name</label>
+<input id="guest-name" name="name" required maxlength="70" placeholder="Enter your name">
+<label for="guest-phone">Phone number</label>
+<input id="guest-phone" name="phone" required type="tel" placeholder="e.g. 07XXXXXXXX">
+<label for="booking-date">Preferred date</label>
+<input id="booking-date" name="date" type="date" required>
+<label for="booking-time">Preferred time</label>
+<input id="booking-time" name="time" type="time" required>
+<label for="guest-count">Number of guests</label>
+<select id="guest-count" name="guests">
+    <option>1</option>
+    <option>2</option>
+    <option>3</option>
+    <option>4</option>
+    <option>5</option>
+    <option>6</option>
+    <option>7</option>
+    <option>8</option>
+    <option>More than 8</option>
+</select>
+<label for="booking-note">Additional request (optional)</label>
+<textarea id="booking-note" name="note" rows="4" placeholder="Any special requests?"></textarea>
+<button class="btn" type="submit">Send reservation request</button>
+<p id="reservation-feedback" class="form-feedback" aria-live="polite"></p>
+</form>
+</section>
+</main>
+<footer class="site-footer">
+    <div>
+        <a class="brand brand-light" href="index.html"><img src="images/logo.png" alt="Naris House logo" class="logo-img" width="64" height="42"> NARIS <span>HOUSE</span></a>
+        <p>Where African Taste Meets Excellence.</p>
+    </div>
+    <p>Proposed restaurant concept · Nkozi,Mpigi,Uganda</p>
+    <p class="small">© <span class="year"></span> Naris House.</p>
+</footer>
+</body></html>

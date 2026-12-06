@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the sample menu at Naris House.">
+  <title>Our Menu | Naris House</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img src="images/logo.png" alt="Naris House logo" class="logo-img" width="80" height="52">
+    NARIS <span>HOUSE</span>
+  </a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a class="active" href="menu.html">Our Menu</a>
+    <a href="about.html">About Us</a>
+    <a href="reservations.html">Reservations</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+<section class="page-banner">
+  <p class="eyebrow">Fresh ideas, familiar flavours</p>
+  <h1>Our Menu</h1>
+  <p>Explore a sample of the dishes planned for Naris House.</p>
+</section>
+<section class="section">
+    <div class="menu-toolbar">
+    <label for="category-filter">Filter meals</label>
+    <select id="category-filter">
+      <option value="all">All items</option>
+      <option value="local">African favourites</option>
+      <option value="grill">Grills</option>
+      <option value="vegetarian">Vegetarian</option>
+      <option value="drinks-hot">Hot drinks</option>
+      <option value="drinks-cold">Cold drinks</option>
+    </select>
+  </div>
+  <div class="menu-grid">
+    <article class="menu-item" data-category="local"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="African-inspired meal bowl"><div><span class="tag">African favourites</span><h3>House special platter</h3><p>A generous combination of local-style sides and a main dish.</p><div class="menu-bottom"><strong>UGX 18,000*</strong><button class="btn btn-small add-order" data-meal="House special platter" data-price="18000">Add to order</button></div></div></article>
+    <article class="menu-item" data-category="grill"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80" alt="Grilled chicken with side dishes"><div><span class="tag">Grills</span><h3>Grilled chicken</h3><p>Seasoned grilled chicken served with a side of your choice.</p><div class="menu-bottom"><strong>UGX 22,000*</strong><button class="btn btn-small add-order" data-meal="Grilled chicken" data-price="22000">Add to order</button></div></div></article>
+    <article class="menu-item" data-category="local"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=80" alt="Rice and vegetable meal"><div><span class="tag">African favourites</span><h3>Rice and stew</h3><p>Comforting rice served with a rich, flavourful stew.</p><div class="menu-bottom"><strong>UGX 15,000*</strong><button class="btn btn-small add-order" data-meal="Rice and stew" data-price="15000">Add to order</button></div></div></article>
+    <article class="menu-item" data-category="vegetarian"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Fresh vegetable salad"><div><span class="tag">Vegetarian</span><h3>Fresh garden bowl</h3><p>A colourful mix of fresh vegetables and seasonal ingredients.</p><div class="menu-bottom"><strong>UGX 12,000*</strong><button class="btn btn-small add-order" data-meal="Fresh garden bowl" data-price="12000">Add to order</button></div></div></article>
+  </div>
+
+  <div class="section-heading" style="margin-top:50px;">
+    <p class="eyebrow">Sip &amp; savour</p>
+    <h2>Hot &amp; Cold Drinks</h2>
+    <p>Perfect companions for any time of day — cool refreshments for hot weather, warming cups for cool or rainy days.</p>
+  </div>
+  <div class="menu-grid">
+    <article class="menu-item" data-category="drinks-hot">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="Hot coffee">
+      <div>
+        <span class="tag">Hot drinks</span>
+        <h3>House Filter Coffee</h3>
+        <p>Freshly brewed, rich and aromatic — ideal on cool or rainy days.</p>
+        <div class="menu-bottom"><strong>UGX 6,000*</strong><button class="btn btn-small add-order" data-meal="House Filter Coffee" data-price="6000">Add to order</button></div>
+      </div>
+    </article>
+    <article class="menu-item" data-category="drinks-hot">
+      <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=700&q=80" alt="African tea">
+      <div>
+        <span class="tag">Hot drinks</span>
+        <h3>Spiced African Tea</h3>
+        <p>Warming tea with local spices. Perfect for an evening breeze or chilly weather.</p>
+        <div class="menu-bottom"><strong>UGX 5,000*</strong><button class="btn btn-small add-order" data-meal="Spiced African Tea" data-price="5000">Add to order</button></div>
+      </div>
+    </article>
+    <article class="menu-item" data-category="drinks-hot">
+      <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80" alt="Hot chocolate">
+      <div>
+        <span class="tag">Hot drinks</span>
+        <h3>Rich Hot Chocolate</h3>
+        <p>Creamy cocoa for when temperatures drop or you simply want comfort.</p>
+        <div class="menu-bottom"><strong>UGX 7,500*</strong><button class="btn btn-small add-order" data-meal="Rich Hot Chocolate" data-price="7500">Add to order</button></div>
+      </div>
+    </article>
+    <article class="menu-item" data-category="drinks-cold">
+      <img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=700&q=80" alt="Fresh passion juice">
+      <div>
+        <span class="tag">Cold drinks</span>
+        <h3>Fresh Passion Juice</h3>
+        <p>Chilled passion fruit juice — a bright, cooling pick-me-up on hot days.</p>
+        <div class="menu-bottom"><strong>UGX 5,500*</strong><button class="btn btn-small add-order" data-meal="Fresh Passion Juice" data-price="5500">Add to order</button></div>
+      </div>
+    </article>
+    <article class="menu-item" data-category="drinks-cold">
+      <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=80" alt="Iced lemon drink">
+      <div>
+        <span class="tag">Cold drinks</span>
+        <h3>Iced Lemon Refresher</h3>
+        <p>Zesty, ice-cold lemonade to beat the heat and refresh the senses.</p>
+        <div class="menu-bottom"><strong>UGX 5,000*</strong><button class="btn btn-small add-order" data-meal="Iced Lemon Refresher" data-price="5000">Add to order</button></div>
+      </div>
+    </article>
+    <article class="menu-item" data-category="drinks-cold">
+      <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=80" alt="Mango smoothie">
+      <div>
+        <span class="tag">Cold drinks</span>
+        <h3>Mango Cooler Smoothie</h3>
+        <p>Creamy mango blend served ice-cold — our favourite hot-weather treat.</p>
+        <div class="menu-bottom"><strong>UGX 8,000*</strong><button class="btn btn-small add-order" data-meal="Mango Cooler Smoothie" data-price="8000">Add to order</button></div>
+      </div>
+    </article>
+  </div>
+
+  <p class="small muted">*Illustrative prices for demonstration only. Confirm all prices and availability with the real client.</p>
+  <aside class="cart-panel">
+    <div>
+      <h2>Your order</h2>
+      <p id="cart-empty">Your selected meals will appear here.</p>
+      <ul id="cart-list" class="cart-list"></ul>
+      <p class="cart-total">Total: <strong id="cart-total">UGX 0</strong></p>
+    </div>
+    <button class="btn" id="send-order">Continue order on WhatsApp</button>
+  </aside>
+</section>
+</main>
+<footer class="site-footer">
+  <div>
+    <a class="brand brand-light" href="index.html"><img src="images/logo.png" alt="Naris House logo" class="logo-img" width="64" height="42"> NARIS <span>HOUSE</span></a>
+    <p>Where African Taste Meets Excellence.</p>
+  </div><p>Proposed restaurant concept · Nkozi,Mpigi, Uganda</p>
+  <p class="small">© <span class="year"></span> Naris House.</p>
+</footer>
+</body>
+  </html>
